@@ -3,6 +3,12 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.4
+sgtk windows now first appear above houdini.
+
+*Details:*
+Added os specific support to make sure that sgtk dialogs do not appear behind Houdini
+
 # v0.1.3
 Experimental Release of the new engine version to the app store.
 
@@ -15,6 +21,8 @@ Minor changes to work nicely with core v0.12.5
 
 # v0.1.0
 Initial release to the App Store.
+
+
 
 
 
