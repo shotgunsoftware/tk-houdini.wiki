@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.5
+PySide bundled for Windows.  Houdini version check.  Unicode support.  Fix for debug output.
+
+*Details:*
+PySide for Windows is now bundled.  As linux uses the system python, docs
+updated to reflect that dependency.
+Version check added for Houdini version 12+
+Unicode support in PySide
+Fix for being able to turn off debug output.
+
 # v0.1.4
 sgtk windows now first appear above houdini.
 
@@ -21,6 +31,8 @@ Minor changes to work nicely with core v0.12.5
 
 # v0.1.0
 Initial release to the App Store.
+
+
 
 
 
