@@ -17,9 +17,9 @@ supported Qt build that is binary compatible with the application.
 
 ## PySide
 
-The engine depends on there being a PySide install compatible with the python interpreter
-that Houdini is configured to run.  The engine config options for extra syspath can be
-used to make sure a directory with that PySide is in Houdini's lookup path.
+On Windows, we have bundled a compatible PySide build that will work with the python
+that Houdini runs.  On Linux, Houdini uses the system python (per http://www.sidefx.com/docs/houdini12.0/hom/)
+which needs to have PySide support.
 
 ## Menu loading
 
