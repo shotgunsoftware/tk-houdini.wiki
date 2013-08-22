@@ -28,19 +28,5 @@ Updated manifest to be 0.12.5 compatible
 # v0.1.1
 Minor changes to work nicely with core v0.12.5
 
-
 # v0.1.0
 Initial release to the App Store.
-
-
-
-
-
-
-
-
-
-
-
-
-
