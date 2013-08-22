@@ -26,3 +26,9 @@ which needs to have PySide support.
 The Shotgun menu in Houdini is generated before Houdini starts, and Houdini does not
 support dynamic changes to its menus at runtime.  Due to this, the toolkit commands
 registered in the menu can not update on context changes.
+
+## Houdini engine specific methods
+
+### register_olt(otl_path)
+
+Call this method when your app needs to have Houdini load an OTL file. The method takes only one argument which is the path to the OTL file. Even if the function is called multiple times with the same path because the same app is instanced twice in a config, the engine will make sure Houdini loads up the file once.
