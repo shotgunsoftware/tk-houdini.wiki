@@ -34,7 +34,7 @@ OTLs, you can just drop them into a folder called **otls** and the Houdini engin
 will automatically load them into your session:
 
 <center>
-![Houdini OTLs](images/gizmo.png) 
+![Houdini OTLs](images/otls_path.png) 
 </center>
 
 You can then easily access your nodes via the usual Houdini methods.
