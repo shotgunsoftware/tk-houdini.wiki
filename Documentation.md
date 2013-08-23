@@ -27,8 +27,20 @@ The Shotgun menu in Houdini is generated before Houdini starts, and Houdini does
 support dynamic changes to its menus at runtime.  Due to this, the toolkit commands
 registered in the menu can not update on context changes.
 
-## Houdini engine specific methods
+## Apps with OTLs
 
-### register_olt(otl_path)
+The Houdini engine makes it easy to load application supplied OTLs. If you are writing an app which uses 
+OTLs, you can just drop them into a folder called **otls** and the Houdini engine
+will automatically load them into your session:
 
-Call this method when your app needs to have Houdini load an OTL file. The method takes only one argument which is the path to the OTL file. Even if the function is called multiple times with the same path because the same app is instanced twice in a config, the engine will make sure Houdini loads up the file once.
+<center>
+![Houdini OTLs](images/gizmo.png) 
+</center>
+
+You can then easily access your nodes via the usual Houdini methods.
+
+**Warning!!** Please note that while the use of OTLs may be convenient, it is typically NOT 
+the right solution if you want to create nodes that persist in a scene. The reason for this is
+because as soon as you have put an OTL in the scene, you have introduced a dependency between
+that scene and the OTL code. Not only will you need to load the Shotgun Toolkit every time you load the scene, but you also need to carefully manage your code so that any updates to the code does not break
+old OTLs being used in scenes.
