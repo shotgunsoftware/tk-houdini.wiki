@@ -19,7 +19,7 @@ supported Qt build that is binary compatible with the application.
 
 On Windows, we have bundled a compatible PySide build that will work with the python
 that Houdini runs.  On Linux, Houdini uses the system python (per http://www.sidefx.com/docs/houdini12.0/hom/)
-which needs to have PySide support.
+which needs to have PySide or PyQt support.
 
 ## Menu loading
 
@@ -29,17 +29,17 @@ registered in the menu can not update on context changes.
 
 ## Apps with OTLs
 
-The Houdini engine makes it easy to load application supplied OTLs. If you are writing an app which uses 
+The Houdini engine makes it easy to load application supplied OTLs. If you are writing an app which uses
 OTLs, you can just drop them into a folder called **otls** and the Houdini engine
 will automatically load them into your session:
 
 <center>
-![Houdini OTLs](images/otls_path.png) 
+![Houdini OTLs](images/otls_path.png)
 </center>
 
 You can then easily access your nodes via the usual Houdini methods.
 
-**Warning!!** Please note that while the use of OTLs may be convenient, it is typically NOT 
+**Warning!!** Please note that while the use of OTLs may be convenient, it is typically NOT
 the right solution if you want to create nodes that persist in a scene. The reason for this is
 because as soon as you have put an OTL in the scene, you have introduced a dependency between
 that scene and the OTL code. Not only will you need to load the Shotgun Toolkit every time you load the scene, but you also need to carefully manage your code so that any updates to the code does not break
