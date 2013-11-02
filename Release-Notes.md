@@ -3,6 +3,12 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.6
+Updated to support PyQt
+
+*Details:*
+Updated to support either PyQt or PySide.  PySide will be preferred if it is available.
+
 # v0.1.5
 PySide bundled for Windows.  Houdini version check.  Unicode support.  Fix for debug output.
 
@@ -30,3 +36,5 @@ Minor changes to work nicely with core v0.12.5
 
 # v0.1.0
 Initial release to the App Store.
+
+
