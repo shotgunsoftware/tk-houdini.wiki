@@ -3,6 +3,12 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.8
+Fix to let the engine run from houdini batch and hython.
+
+*Details:*
+Fix to let the engine run from houdini batch and hython.
+
 # v0.1.7
 Updated PyQt compatibility
 
@@ -39,6 +45,8 @@ Minor changes to work nicely with core v0.12.5
 
 # v0.1.0
 Initial release to the App Store.
+
+
 
 
 
