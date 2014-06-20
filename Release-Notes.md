@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.0
+Updated engine to use new dark theme. Misc tweaks and fixes.
+
+*Details:*
+- The engine now uses the new dark theme introduced in 0.14.56. Toolkit UIs running in Houdini now look more similar to Maya's UI look and feel.
+- Error logging no longer pops up error messages in dialogs, instead it just logs a message. This is consistent with they way other engines work.
+- Since houdini runs its python console in a separate thread, running toolkit command from the console which results in UI generation would previously crash the system. Added protection for this so that if a UI is launched outside of the main UI thread, an error message is raised.
+
 # v0.1.11
 Updated PySide version handling to support very old versions!
 
@@ -60,6 +68,8 @@ Minor changes to work nicely with core v0.12.5
 
 # v0.1.0
 Initial release to the App Store.
+
+
 
 
 
