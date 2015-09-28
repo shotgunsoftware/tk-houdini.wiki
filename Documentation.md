@@ -33,7 +33,8 @@ registered in the menu can not update on context changes.
 ![Shotgun shelf](images/shelf.png)
 </center>
 
-Release v0.2.4 introduces a dynamic Shotgun shelf to the houdini engine. The
+
+Release **v0.2.4** introduces a dynamic Shotgun shelf to the houdini engine. The
 shelf displays any registered app commands as tool buttons. The buttons will
 be displayed in roughly the same order as the menu commands.
 
