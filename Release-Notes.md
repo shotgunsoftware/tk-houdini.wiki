@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.4
+**2015-Sep-28**
+
+fix to allow Shotgun shelf to work in houdini 13
+
 # v0.2.3
 **2015-Sep-25**
 
@@ -79,6 +84,8 @@ Minor changes to work nicely with core v0.12.5
 
 # v0.1.0
 Initial release to the App Store.
+
+
 
 
 
