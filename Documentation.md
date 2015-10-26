@@ -89,3 +89,55 @@ the right solution if you want to create nodes that persist in a scene. The reas
 because as soon as you have put an OTL in the scene, you have introduced a dependency between
 that scene and the OTL code. Not only will you need to load the Shotgun Toolkit every time you load the scene, but you also need to carefully manage your code so that any updates to the code does not break
 old OTLs being used in scenes.
+
+## Startup Debugging via Terminal on OS X
+
+Turning on `debug_logging` for the `tk-houdini` engine on OS X will not send all debug messages to the Terminal. This is because, by default, the [`tk-multi-launchapp`](https://github.com/shotgunsoftware/tk-multi-launchapp) app uses the `open` command to launch executables. This does not spawn a new subprocess from the Terminal, but rather uses OS X's Launch Services to create a new process elsewhere. As a result, the log statements are not shown. Even having a python shell saved in the user's default desktop in houdini does not seem to show debugging statements during startup. After startup, and embedded python shell will show debug logging statements, but there is a gap in available output during startup. If you need access to debug logging statements during Houdini engine startup, you can make 2 changes.
+
+First, change your `houdini_mac` path (temporarily) in your test configuration to point to the executable inside the Houdini app bundle. For example:
+
+```
+#houdini_mac: /Applications/Houdini 15.0.272/Houdini Apprentice.app
+houdini_mac: /Applications/Houdini\ 15.0.272/Houdini\ Apprentice.app/Contents/MacOS/happrentice
+```
+
+Next, you can make a copy of the `tk-multi-launchapp` app's `app_launch` hook in your test configuration's `config/hooks` directory and point to it in your `config/env/includes/app_launchers.yml` file:
+
+```
+launch_houdini:
+  defer_keyword: ''
+  engine: tk-houdini
+  extra: {}
+  hook_app_launch: app_launch    # <----- use a custom app_launch hook
+  hook_before_app_launch: default
+  icon: '{target_engine}/icon_256.png'
+  linux_args: ''
+  linux_path: '@houdini_linux'
+  location: {name: tk-multi-launchapp, type: app_store, version: v0.6.6}
+  mac_args: ''
+  mac_path: '@houdini_mac'
+  menu_name: Launch Houdini
+  versions: []
+  windows_args: ''
+  windows_path: '@houdini_windows'
+```
+
+Then all you have to do is modify the launch logic to launch the executable directly. As an example, you could keep the old behavior for directories (application bundles) and otherwise execute the command directly. Here's an example: 
+
+```
+        elif system == "darwin":
+            # on the mac, the executable paths are normally pointing
+            # to the application bundle and not to the binary file
+            # embedded in the bundle, meaning that we should use the
+            # built-in mac open command to execute it
+            if os.path.isdir(app_path):
+                cmd = "open -n \"%s\"" % (app_path)
+                if app_args:
+                    cmd += " --args \"%s\"" % app_args.replace("\"", "\\\"")
+
+            # not a directory, execute directly
+            else:
+                cmd = "%s %s" % (app_path, app_args.replace("\"", "\\\""))
+```
+
+The next time you run `launch_houdini` via `tank` in the Terminal, you should get all the debug output. Once you're done testing, don't forget to revert your path and undo your app launch changes. Happy debugging!
