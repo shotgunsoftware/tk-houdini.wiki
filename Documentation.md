@@ -71,6 +71,18 @@ set inside houdini.
 Once added to a shelf set the Shotgun shelf will remain there between houdini
 sessions and will update dynamically as your shotgun context changes. 
 
+## Panels
+
+As of **v0.2.8** the engine adds support for embedded toolkit panels. 
+
+The panel support currently requires Houdini version **15.0.272** or later for
+proper embedded panels. Registered panels will show up as panes in the pane 
+menu for supported versions of Houdini.
+
+Older versions of Houdini will display the registered panels as dialogs. SESI
+may backport some bug fixes to newer builds of Houdini 14. If and when that
+happens, we will make embedded panels work for those versions as well. 
+
 ## Apps with OTLs
 
 The Houdini engine makes it easy to load application supplied OTLs. If you are writing an app which uses
