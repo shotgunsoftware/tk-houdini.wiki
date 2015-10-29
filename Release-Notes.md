@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.2.7
 **2015-Oct-29**
 
-Updates to the engine for better integration with Houdini 14+
+Limits engine support on OS X to Houdini 14+
 
 # v0.2.6
 **2015-Oct-25**
