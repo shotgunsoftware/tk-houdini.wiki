@@ -37,7 +37,7 @@ engine now supports rebuilding of the Shotgun menu on context switches.
 
 In Houdini 14 and older, the Shotgun menu in Houdini is generated before
 Houdini starts and is static throughout the session. Due to this, the toolkit
-commands registered in the menu can not update on context changes.
+commands registered in the menu will not update on context changes.
 
 ## Shotgun shelf
 
