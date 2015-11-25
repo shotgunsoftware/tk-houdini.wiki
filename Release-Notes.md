@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.0.0
+**2015-Nov-25**
+
+Houdini engine 1.0 release. Supports H14, H15, OSX, reloadable menus, tk panels and more.
+
 # v0.2.11
 **2015-Nov-25**
 
@@ -119,6 +124,8 @@ Minor changes to work nicely with core v0.12.5
 
 # v0.1.0
 Initial release to the App Store.
+
+
 
 
 
