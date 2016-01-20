@@ -32,7 +32,7 @@ PyQt support.
 </center>
 
 
-A dynamic menu system was introduced by Side Effects as of Houdini 15, so the houdini
+A dynamic menu system was introduced by Side Effects as of Houdini 15, so the
 engine now supports rebuilding of the Shotgun menu on context switches. 
 
 In Houdini 14 and older, the Shotgun menu in Houdini is generated before
