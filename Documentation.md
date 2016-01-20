@@ -1,7 +1,7 @@
-The Houdini engine contains a standard platform for integrating Shotgun Apps into Houdini.
+The Shotgun Engine for Houdini contains a standard platform for integrating Shotgun Apps into Houdini.
 
 <center>
-![Houdini engine](images/engine.png)
+![Shotgun Engine for Houdini](images/engine.png)
 </center>
 
 
@@ -9,7 +9,7 @@ The Houdini engine contains a standard platform for integrating Shotgun Apps int
 
 ## Supported platforms
 
-The Houdini engine is currently supported on Windows, Linux, and OSX.
+The Shotgun Engine for Houdini is currently supported on Windows, Linux, and OSX.
 
 On OSX, only more recent verisons of Houdini are supported (14 and 15). Due to
 the way that older verisons of Houdini were compiled for OSX (with operating
@@ -46,7 +46,7 @@ commands registered in the menu will not update on context changes.
 </center>
 
 
-Release **v0.2.4** introduced a dynamic Shotgun shelf to the houdini engine. The
+Release **v0.2.4** introduced a dynamic Shotgun shelf to the engine. The
 shelf displays any registered app commands as tool buttons. The buttons will
 be displayed in roughly the same order as the menu commands.
 
@@ -98,8 +98,8 @@ happens, we will make embedded panels work for those versions as well.
 
 ## Apps with OTLs
 
-The Houdini engine makes it easy to load application supplied OTLs. If you are writing an app which uses
-OTLs, you can just drop them into a folder called **otls** and the Houdini engine
+The Shotgun Engine for Houdini makes it easy to load application supplied OTLs. If you are writing an
+app which uses OTLs, you can just drop them into a folder called **otls** and the engine
 will automatically load them into your session:
 
 <center>
@@ -126,7 +126,7 @@ having a python shell saved in the user's default desktop in houdini does not
 seem to show debugging statements during startup. After startup, and embedded
 python shell will show debug logging statements, but there is a gap in
 available output during startup. If you need access to debug logging statements
-during Houdini engine startup, you can make 2 changes.
+during engine startup, you can make 2 changes.
 
 First, change your `houdini_mac` path (temporarily) in your test configuration
 to point to the executable inside the Houdini app bundle. For example:
@@ -183,4 +183,3 @@ example:
 The next time you run `launch_houdini` via `tank` in the Terminal, you should
 get all the debug output. Once you're done testing, don't forget to revert your
 path and undo your app launch changes. Happy debugging!
-
