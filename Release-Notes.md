@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.0.8
+**2016-Aug-06**
+
+hot fix for houdini bug when mouse over shotgun menu buttons.
+
 # v1.0.7
 **2016-Jun-24**
 
@@ -159,6 +164,8 @@ Minor changes to work nicely with core v0.12.5
 
 # v0.1.0
 Initial release to the App Store.
+
+
 
 
 
