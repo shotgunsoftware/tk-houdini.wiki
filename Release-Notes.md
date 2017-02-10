@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.0.11
+**2017-Feb-10**
+
+Guard automatic context switching with a check of the engine config setting
+
 # v1.0.10
 **2016-Aug-19**
 
@@ -174,6 +179,8 @@ Minor changes to work nicely with core v0.12.5
 
 # v0.1.0
 Initial release to the App Store.
+
+
 
 
 
