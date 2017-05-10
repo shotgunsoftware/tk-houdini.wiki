@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v1.2.0
 **2017-May-10**
 
-zero config updates
+Adds support for launching Houdini using the new Software entity setup in Shotgun. It also includes a houdini plugin that can run standalone or directly from within the engine.
 
 # v1.1.0
 **2017-Apr-25**
