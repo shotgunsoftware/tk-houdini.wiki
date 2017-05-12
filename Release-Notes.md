@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.2.1
+**2017-May-12**
+
+bumps required core version to v0.18.45
+
 # v1.2.0
 **2017-May-10**
 
@@ -189,6 +194,8 @@ Minor changes to work nicely with core v0.12.5
 
 # v0.1.0
 Initial release to the App Store.
+
+
 
 
 
