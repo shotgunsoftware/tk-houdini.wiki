@@ -3,6 +3,20 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.2.3
+**2017-Aug-15**
+
+Fixes to improve compatibility with Houdini 16.
+
+*Details:*
+
+Compatibility with Houdini 16 is improved. Engine-level qss has
+been added to address styling problems with Qt apps, and fixes for
+ssl compatibility with Python modules bundled with Houdini are
+included. There continues to be a Python pane problem on OS X,
+resulting in the Shotgun Panel app having some visual problems on
+that operating system.
+
 # v1.2.2
 **2017-Jun-29**
 
