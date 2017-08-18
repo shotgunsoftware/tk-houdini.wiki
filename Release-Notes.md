@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.2.7
+**2017-Aug-19**
+
+Stops Toolkit dialogs from falling behind Houdini on OS X.
+
 # v1.2.6
 **2017-Aug-16**
 
