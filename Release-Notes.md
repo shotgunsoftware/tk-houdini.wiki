@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.4.0
+**2018-Feb-16**
+
+Styling fixes for Houdini 16.x.
+
+*Details:*
+
+Our old approach to styling from H15 and under causes problems with H16.x, where some of our style changes bleed into Houdini's dialogs. As such, we've had to take a different approach to styling for H16+.
+
 # v1.3.0
 **2017-Nov-08**
 
