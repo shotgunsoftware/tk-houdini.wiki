@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.5.0
+**2018-Mar-02**
+
+Resolves a bug that caused panel apps to not load when launched from Houdini's native pane tab menu.
+
+*Details:*
+
+A mechanism was in place that renamed new PaneTabs in such a way that the engine could later identify it. This allowed us to activate an existing Shotgun Panel instance if one had been launched, rather than showing a duplicate. This breaks Houdini 16.x, however, so we've had to implement an alternative approach to get the same result.
+
 # v1.4.3
 **2018-Mar-01**
 
