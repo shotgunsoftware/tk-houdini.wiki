@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.5.2
+**2018-Apr-19**
+
+Changes how we path to a checkbox image in qss. No visible change in functionality or styling.
+
+*Details:*
+
+Some issues around workfiles2 were reported by a few clients related to the os.chdir call we added as part of the v1.5.1 release of the engine. To address these issues, we've changed approaches to allow us to remove the os.chdir call.
+
 # v1.5.1
 **2018-Mar-09**
 
