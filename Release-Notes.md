@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.6.1
+**2019-Apr-05**
+
+Fixes slow startup on 17.0.506
+
 # v1.6.0
 **2019-Jan-16**
 
@@ -330,6 +335,8 @@ Minor changes to work nicely with core v0.12.5
 
 # v0.1.0
 Initial release to the App Store.
+
+
 
 
 
