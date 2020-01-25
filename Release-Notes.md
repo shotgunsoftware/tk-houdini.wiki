@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.6.3
+**2020-Jan-25**
+
+There are Qt-related stability issues in Houdini 18 in builds older than 18.0.348. We've now worked around one and warned of others at launch time.
+
+*Details:*
+
+Early builds of Houdini 18 come with some stability problems related to Qt/PySide2. In one of those cases we have been able to work around the issue at the expense of window parenting behavior for Toolkit dialogs. In others, however, we were unable to properly fix or work around the issues. As such, in Houdini 18 releases older than 18.0.348, we now display a warning dialog on launch to inform users of the potential stability issues they may encounter.
+
 # v1.6.2
 **2019-Nov-26**
 
