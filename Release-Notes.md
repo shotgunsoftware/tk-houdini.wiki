@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.7.1
+**2020-Apr-14**
+
+Adds a bug fix and a small feature.
+
+*Details:*
+
+- Fixes an issue where the engine wouldn't load app otl files in Houdini on startup when there was no GUI present (which could be done by launching hython). A big thanks goes out to Patrick Macdonald for providing this fix!
+- Adds a small feature to allow the Houdini engine to load version specific otl files from an app. An app can now have version folders inside their `otl` folder that represent the Houdini version, and the engine will load the otls that best match the current Houdini version. For example you could have a `otls/v16.x.x` folder and a `otls/v18.x.x` folder and if you were running Houdini 17 it would choose to load any otls from the `v16.x.x` folder, since it will try to load the otls from the closest matching version folder that is either the current version or lower.
+
 # v1.7.0
 **2020-Mar-24**
 
