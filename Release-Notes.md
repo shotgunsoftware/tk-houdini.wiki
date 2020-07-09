@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.7.2
+**2020-July-09**
+
+Fixes a bug, introduced in v1.7.0
+
+*Details:*
+
+Fixes an issue on Linux in Houdini versions 17.0 and before, where it would error on start up.
+
 # v1.7.1
 **2020-Apr-14**
 
