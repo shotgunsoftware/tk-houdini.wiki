@@ -4,7 +4,7 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v1.7.2
-**2020-July-09**
+**2020-Jul-09**
 
 Fixes a bug, introduced in v1.7.0
 
