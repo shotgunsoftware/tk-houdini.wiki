@@ -9,13 +9,7 @@ The Shotgun Engine for Houdini contains a standard platform for integrating Shot
 
 ## Supported platforms
 
-The Shotgun Engine for Houdini is currently supported on Windows, Linux, and OSX.
-
-On OSX, only more recent verisons of Houdini are supported (14 and 15). Due to
-the way that older verisons of Houdini were compiled for OSX (with operating
-system level garbage collection) there was no supported Qt build that was binary
-compatible with the application. As of Houdini 14, Houdini comes bundled with 
-PySide so there is no need for an external build.
+The Shotgun Engine for Houdini is currently supported on Windows, Linux, and OSX
 
 ## PySide
 
