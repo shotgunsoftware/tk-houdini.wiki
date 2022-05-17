@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v1.8.4
 **2022-May-17** 
 
-Fixes the issue where TK_HOUDINI_TMP is not being set when bootstrap_classic() was called and Houdini is not launched with tk-multi-launchapp. Now "get_classic_startup_env()" is called inside "bootstrap_classic()", to set the necessary env variables for a classic startup including the "TK_HOUDINI_TMP" env var.
+Fixes the issue where TK_HOUDINI_TMP is not being set when Houdini is not launched with tk-multi-launchapp. Now "get_classic_startup_env()" is called inside "bootstrap_classic()", to set the necessary env variables for a classic startup including the "TK_HOUDINI_TMP" env var. Also removes Python 2.6 support in toolkit.
 
 # v1.8.3
 **2022-Mar-28**
