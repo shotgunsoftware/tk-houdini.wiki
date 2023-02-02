@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v1.8.5
 **2023-Feb-02** 
 
-Add support for Houdini 19.5 / Python 3.9
+Add support for Houdini 19.5 / Python 3.9.
 
 # v1.8.4
 **2022-May-17** 
