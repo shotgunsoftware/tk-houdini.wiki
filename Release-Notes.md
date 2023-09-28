@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.8.6
+**2023-Sep-28**
+
+Add hook for tk-multi-workfiles2 and documentation link updates.
+
+*Details:*
+
+- The `ui_config.py` hook is used to customize the style of the tk-multi-workfiles2 list view (new in v0.14.0)
+
 # v1.8.5
 **2023-Feb-02** 
 
