@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v1.8.7
 **2024-Jan-29**
 
-Fix integration for Houdini 20 with Python 3.10
+Fix integration for Houdini 20 with Python 3.10 (Thanks to @paulgolter)
 
 # v1.8.6
 **2023-Sep-28**
