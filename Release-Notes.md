@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v1.9.2
 **2024-Sep-9**
 
-Create a setting for having a short menu name & Remove Python 2 compatibility
+Create the use_short_menu_name setting & Remove Python 2 compatibility
 
 # v1.9.1
 **2024-May-8**
