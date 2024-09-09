@@ -8,8 +8,6 @@ questions about a particular release, don't hesitate to contact our support team
 
 Create a setting for having a short menu name & Remove Python 2 compatibility
 
-Fix infinite loop for multiple panels
-
 # v1.9.1
 **2024-May-8**
 
