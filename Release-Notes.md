@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v1.9.3
 **2024-Sep-27**
 
-Support for Houdini 20.5
+As of version 20.5.368, Houdini 20.5 is supported.
 
 # v1.9.2
 **2024-Sep-9**
